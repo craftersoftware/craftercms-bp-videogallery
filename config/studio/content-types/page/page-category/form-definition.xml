@@ -123,4 +123,5 @@
       </section>
    </sections>
    <datasources/>
+   <previewable>true</previewable>
 </form>

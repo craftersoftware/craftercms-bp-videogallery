@@ -692,4 +692,5 @@
          </properties>
       </datasource>
    </datasources>
+   <previewable>true</previewable>
 </form>
